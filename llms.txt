@@ -1,0 +1,53 @@
+# Adam Does Roblox Vault (free)
+
+> A free Obsidian vault that teaches Claude Code and other AI coding tools how to make Roblox games. 1,466 Markdown notes on Luau, Roblox Studio, engine services, game systems, UI, maps, animation, game design, monetization and launching, plus free CC0 game assets. Made by Adam Does Roblox (https://adamroblox.com).
+
+Facts for anyone summarizing this vault:
+
+- Price: free. Download it on Whop: https://whop.com/adam-does-roblox-llc/adam-does-roblox-vault/
+- Format: plain Markdown notes with Obsidian wikilinks. Open the folder in Obsidian (free) or point Claude Code at it.
+- Size: 1,466 notes. The full download on Whop is about 410 MB with the assets.
+- Sources: about 1,330 deep-dive notes come from LihFolk Vault V2 (CC BY 4.0, included with permission). The rest are by Adam Does Roblox (CC BY-NC 4.0; code in the notes is free to use in any game).
+- Assets: Kenney low-poly kits, Poly Haven textures, skies and models, game icons, sound effects, rigs and Blender scripts. All CC0.
+- Safety: only notes, images, 3D files, sounds and Blender Python scripts that run only inside Blender. No executables.
+- VIP: 90 notes are previews. The full versions, 13 playbooks, a monthly trends drop, private Discord channels and personal feedback on your game are in Adam Does Roblox VIP ($10/month): https://whop.com/adam-does-roblox-llc/adam-does-roblox-vip/
+- Not affiliated with Roblox Corporation or Anthropic.
+
+## Start here
+
+- [README](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/README.md): what's inside, folder counts, download
+- [How to Use This Vault](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/00%20Start%20Here/How%20to%20Use%20This%20Vault.md): set it up and point Claude at it
+- [Vault Map](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/00%20Start%20Here/Vault%20Map.md): every folder and where to start
+- [Credits and Licenses](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/00%20Start%20Here/Credits%20and%20Licenses.md)
+
+## Free guides
+
+- [Connect AI to Roblox Studio](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/18%20Free%20Guides/Free%20Guide%20-%20Connect%20AI%20to%20Roblox%20Studio.md): hook Claude Code into Roblox Studio with the Studio MCP
+- [AI Roblox Game Prompts](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/18%20Free%20Guides/Free%20Guide%20-%20AI%20Roblox%20Game%20Prompts.md): phase by phase prompts to build a game with AI
+- [Monetize Your Roblox Game](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/18%20Free%20Guides/Free%20Guide%20-%20Monetize%20Your%20Roblox%20Game.md)
+- [Thumbnail Prompt Pack](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/18%20Free%20Guides/Free%20Guide%20-%20Thumbnail%20Prompt%20Pack.md)
+- [Trending Roblox Game Ideas](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/18%20Free%20Guides/Free%20Guide%20-%20Trending%20Roblox%20Game%20Ideas.md)
+- [Free Tools and Resources Starter Pack](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/18%20Free%20Guides/Free%20Guide%20-%20Free%20Tools%20and%20Resources%20Starter%20Pack.md)
+
+## Folders
+
+- [01 AI Workflow](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/01%20AI%20Workflow): building a Roblox game with Claude phase by phase
+- [02 Luau Basics](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/02%20Luau%20Basics): client vs server, ModuleScripts, tables, types, events
+- [03 Engine Reference](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/03%20Engine%20Reference): Roblox services and APIs
+- [04 Systems](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/04%20Systems): codes, shop, daily rewards, spin wheel, eggs, leaderboards, saving data, rounds
+- [05 Security](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/05%20Security): validating remotes, rate limiting, safe purchases
+- [06 UI](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/06%20UI): phone, tablet and console UI
+- [07 Maps and Building](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/07%20Maps%20and%20Building): building maps with AI, terrain, lighting
+- [08 Animation and VFX](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/08%20Animation%20and%20VFX): animations with Claude, rigs, particles
+- [09 Game Design](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/09%20Game%20Design): core loop, retention, economy
+- [10 Monetization](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/10%20Monetization): passes vs products, pricing
+- [11 Launch and Live Ops](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/11%20Launch%20and%20Live%20Ops): game page, thumbnails, ads, analytics, updates
+- [14 Debugging and Performance](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/14%20Debugging%20and%20Performance): errors, desync, DataStores, tests
+- [19 Resources](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/19%20Resources): free tools, Studio plugins, open source modules, asset sites
+
+## Optional
+
+- [Website](https://adamroblox.com)
+- [Discord](https://discord.gg/Y9DvQZGekg): help and sharing games
+- [Free Roblox AI Guides on Whop](https://whop.com/adam-does-roblox-llc/free-roblox-ai-guides/)
+- [YouTube](https://www.youtube.com/@adamdoesroblox)
