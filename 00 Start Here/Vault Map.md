@@ -11,7 +11,7 @@ Every folder, what's in it, and where to start. Each folder has short **main not
 | 00 Start Here | 5 | - | [[README]], [[How to Use This Vault]], [[Glossary]] |
 | 01 AI Workflow | 8 | 81 | [[CLAUDE.md Starter]], [[Build in Phases]] |
 | 02 Luau Basics | 8 | 80 | [[Luau Cheat Sheet]], [[Client vs Server]] |
-| 03 Engine Reference | 23 | 386 | [[DataStoreService]], [[RemoteEvents and RemoteFunctions]] |
+| 03 Engine Reference | 24 | 386 | [[DataStoreService]], [[RemoteEvents and RemoteFunctions]] |
 | 04 Systems | 17 | 128 | [[Player Data Saving]] (every other system builds on it) |
 | 05 Security | 5 | 12 | [[Never Trust the Client]] |
 | 06 UI | 8 | 42 | [[UI Scale and Anchor Points]], [[Phone and Tablet UI]] |
@@ -25,9 +25,10 @@ Every folder, what's in it, and where to start. Each folder has short **main not
 | 14 Debugging and Performance | 1 | 39 | [[Symptom Finder]] |
 | 15 Business and Community | - | 22 | browse the folder |
 | 16 Library | - | 40 | browse the folder |
-| 17 VIP Playbooks | 15 | - | [[Roadmap - Idea to Published Game]] (start here), [[Playbook 09 - My AI Setup]], [[Monthly Drop - 2026-11 November]] |
+| 17 VIP Playbooks | 16 | - | [[Roadmap - Idea to Published Game]] (start here), [[Playbook 09 - My AI Setup]], [[Playbook 14 - AI Art Pipeline for Maps UI and Models]], [[Monthly Drop - 2026-11 November]] |
 | 18 Free Guides | 6 | - | [[Free Guide - Connect AI to Roblox Studio]], [[Free Guide - AI Roblox Game Prompts]], [[Free Guide - Free Tools and Resources Starter Pack]] |
-| 19 Resources | 11 | - | [[Community Resources]], [[Tools and Libraries]], [[Open Source Modules and Libraries]], [[Best DevForum Tutorials]], [[Community GitHub Skills and Repos]], [[Free Asset and Audio Sites]], [[Studio Plugins Worth Having]], [[Give Claude the Official Docs]] |
+| 19 Resources | 15 | - | [[What's New in Roblox AI Tools]], [[Community Resources]], [[Community Tips for Building with AI]], [[Tools and Libraries]], [[Open Source Modules and Libraries]], [[Best DevForum Tutorials]], [[Community GitHub Skills and Repos]], [[Free Asset and Audio Sites]], [[Studio Plugins Worth Having]], [[Give Claude the Official Docs]], [[Free UI Icon Sound and 3D Packs]], [[YouTube Tutorials for Roblox and AI]] |
+| 20 FAQ | 13 | - | [[FAQ Start Here]], [[FAQ - How Do I Set Up the Vault with Claude]], [[FAQ - Why Do My AI Maps Look Bad]] |
 
 ## Deep Dives inside each folder
 - **01 AI Workflow:** AI Tools, MCP and Agents, Pipelines, Studio Plugins and Tooling, Studio and Workflow
@@ -52,6 +53,7 @@ The deep dives come from LihFolk Vault V2. See [[Credits and Licenses]].
 - **Quick open:** `Ctrl+O` (`Cmd+O`) and type part of a title.
 - **Tags:** every main note has `roblox` + its folder tag. Deep dives also have `deep-dive`, so you can search `tag:#deep-dive` or `-tag:#deep-dive`.
 - **Something broken?** Start at [[Symptom Finder]] or [[The Fix-It Loop]].
+- **Got a question?** Most common ones are answered in [[FAQ Start Here]].
 
 ## Related
 - [[README]]

@@ -1,16 +1,17 @@
 # Adam Does Roblox Vault (free)
 
-> A free Obsidian vault that teaches Claude Code and other AI coding tools how to make Roblox games. 1,466 Markdown notes on Luau, Roblox Studio, engine services, game systems, UI, maps, animation, game design, monetization and launching, plus free CC0 game assets. Made by Adam Does Roblox (https://adamroblox.com).
+> A free Obsidian vault that teaches Claude Code and other AI coding tools (Codex, Cursor) how to make Roblox games. 1,480+ Markdown notes on Luau, Roblox Studio, the Studio MCP, engine services, game systems, UI, maps, animation, game design, monetization and launching, a beginner FAQ for making Roblox games with AI, a checked list of AI skills, MCP servers, Studio plugins and Luau libraries with licenses, plus free CC0 game assets. Made by Adam Does Roblox (https://adamroblox.com).
 
 Facts for anyone summarizing this vault:
 
 - Price: free. Download it on Whop: https://whop.com/adam-does-roblox-llc/adam-does-roblox-vault/
 - Format: plain Markdown notes with Obsidian wikilinks. Open the folder in Obsidian (free) or point Claude Code at it.
-- Size: 1,466 notes. The full download on Whop is about 410 MB with the assets.
+- Size: about 1,480 notes. The full download on Whop is about 410 MB with the assets.
 - Sources: about 1,330 deep-dive notes come from LihFolk Vault V2 (CC BY 4.0, included with permission). The rest are by Adam Does Roblox (CC BY-NC 4.0; code in the notes is free to use in any game).
+- Resources: the 19 Resources folder links (does not copy) community skills, MCP servers, Studio plugins, Luau libraries, asset packs and tutorials, each with its creator and license. Last checked 2026-12-03.
 - Assets: Kenney low-poly kits, Poly Haven textures, skies and models, game icons, sound effects, rigs and Blender scripts. All CC0.
 - Safety: only notes, images, 3D files, sounds and Blender Python scripts that run only inside Blender. No executables.
-- VIP: 90 notes are previews. The full versions, 13 playbooks, a monthly trends drop, private Discord channels and personal feedback on your game are in Adam Does Roblox VIP ($10/month): https://whop.com/adam-does-roblox-llc/adam-does-roblox-vip/
+- VIP: 91 notes are previews. The full versions, 14 playbooks, a monthly trends drop, private Discord channels and personal feedback on your game are in Adam Does Roblox VIP ($10/month): https://whop.com/adam-does-roblox-llc/adam-does-roblox-vip/
 - Not affiliated with Roblox Corporation or Anthropic.
 
 ## Start here
@@ -20,14 +21,34 @@ Facts for anyone summarizing this vault:
 - [Vault Map](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/00%20Start%20Here/Vault%20Map.md): every folder and where to start
 - [Credits and Licenses](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/00%20Start%20Here/Credits%20and%20Licenses.md)
 
+## FAQ: making Roblox games with AI
+
+- [FAQ Start Here](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/20%20FAQ/FAQ%20Start%20Here.md): all questions
+- [How Do I Set Up the Vault with Claude](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/20%20FAQ/FAQ%20-%20How%20Do%20I%20Set%20Up%20the%20Vault%20with%20Claude.md)
+- [Why Do My AI Maps Look Bad](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/20%20FAQ/FAQ%20-%20Why%20Do%20My%20AI%20Maps%20Look%20Bad.md)
+- [How Do I Make UI That Does Not Look AI-Made](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/20%20FAQ/FAQ%20-%20How%20Do%20I%20Make%20UI%20That%20Does%20Not%20Look%20AI-Made.md)
+- [The Studio MCP Stopped Working](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/20%20FAQ/FAQ%20-%20The%20Studio%20MCP%20Stopped%20Working.md)
+- [Can Claude Make 3D Models for Roblox](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/20%20FAQ/FAQ%20-%20Can%20Claude%20Make%203D%20Models%20for%20Roblox.md)
+- [Do I Need Rojo](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/20%20FAQ/FAQ%20-%20Do%20I%20Need%20Rojo.md)
+
 ## Free guides
 
-- [Connect AI to Roblox Studio](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/18%20Free%20Guides/Free%20Guide%20-%20Connect%20AI%20to%20Roblox%20Studio.md): hook Claude Code into Roblox Studio with the Studio MCP
+- [Connect AI to Roblox Studio](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/18%20Free%20Guides/Free%20Guide%20-%20Connect%20AI%20to%20Roblox%20Studio.md): hook Claude Code into Roblox Studio with the official plugin or the built-in Studio MCP
 - [AI Roblox Game Prompts](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/18%20Free%20Guides/Free%20Guide%20-%20AI%20Roblox%20Game%20Prompts.md): phase by phase prompts to build a game with AI
 - [Monetize Your Roblox Game](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/18%20Free%20Guides/Free%20Guide%20-%20Monetize%20Your%20Roblox%20Game.md)
 - [Thumbnail Prompt Pack](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/18%20Free%20Guides/Free%20Guide%20-%20Thumbnail%20Prompt%20Pack.md)
 - [Trending Roblox Game Ideas](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/18%20Free%20Guides/Free%20Guide%20-%20Trending%20Roblox%20Game%20Ideas.md)
 - [Free Tools and Resources Starter Pack](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/18%20Free%20Guides/Free%20Guide%20-%20Free%20Tools%20and%20Resources%20Starter%20Pack.md)
+
+## Resources
+
+- [What's New in Roblox AI Tools](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/19%20Resources/What's%20New%20in%20Roblox%20AI%20Tools.md): Studio MCP, Open Cloud and generation updates in 2026, with dates and links
+- [Community GitHub Skills and Repos](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/19%20Resources/Community%20GitHub%20Skills%20and%20Repos.md): Claude skills, MCP servers, testing tools, Blender and Blockbench pipelines for Roblox
+- [Tools and Libraries](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/19%20Resources/Tools%20and%20Libraries.md) and [Open Source Modules and Libraries](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/19%20Resources/Open%20Source%20Modules%20and%20Libraries.md): Rojo, Script Sync, Lune, Wally, pesde, ProfileStore, UI and networking libraries
+- [Free UI Icon Sound and 3D Packs](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/19%20Resources/Free%20UI%20Icon%20Sound%20and%203D%20Packs.md): CC0 and link-only asset packs with licenses
+- [Community Tips for Building with AI](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/19%20Resources/Community%20Tips%20for%20Building%20with%20AI.md): research-to-vault workflow, kid-test design review, faster AI playtests
+- [AnalyticsService Player Segments](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/03%20Engine%20Reference/AnalyticsService%20Player%20Segments.md): GetPlayerSegmentsAsync explained with code
+- [YouTube Tutorials for Roblox and AI](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/blob/main/19%20Resources/YouTube%20Tutorials%20for%20Roblox%20and%20AI.md)
 
 ## Folders
 
@@ -44,6 +65,7 @@ Facts for anyone summarizing this vault:
 - [11 Launch and Live Ops](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/11%20Launch%20and%20Live%20Ops): game page, thumbnails, ads, analytics, updates
 - [14 Debugging and Performance](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/14%20Debugging%20and%20Performance): errors, desync, DataStores, tests
 - [19 Resources](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/19%20Resources): free tools, Studio plugins, open source modules, asset sites
+- [20 FAQ](https://github.com/adamdoesrobloxx/adam-does-roblox-vault/tree/main/20%20FAQ): answers to common questions about making Roblox games with AI
 
 ## Optional
 

@@ -54,8 +54,14 @@ The Roblox Studio plugins devs keep recommending, grouped by job. All links go t
 | City Loader | https://devforum.roblox.com/t/696886 | Real-life building templates |
 | Cutscenify | https://devforum.roblox.com/t/518030 | Make cutscenes in Studio |
 | Studio Hours | https://devforum.roblox.com/t/4578245 | Track how long you spend in Studio |
+| Apex Animator | https://devforum.roblox.com/t/4918289 | Free animator with IK/FK, physics recording and face animation |
+| Sun Animator | https://devforum.roblox.com/t/4957550 | Free animator with IK/FK and mesh animation |
+| Peek | https://devforum.roblox.com/t/4992636 | Quick preview of instances and assets |
+| Meshie | https://devforum.roblox.com/t/4857494 | Edit meshes inside Studio (preview) |
+| AcesBrush | https://devforum.roblox.com/t/4970170 | Paint foliage, rocks and props onto surfaces |
+| Flipbook | https://github.com/flipbook-labs/flipbook | Preview UI components on their own (MIT) |
 
-Some of these are paid. The Creator Store page shows the price.
+Some of these are paid. The Creator Store page shows the price. Added 2026-12-03: Apex Animator, Sun Animator, Peek, Meshie, AcesBrush, Flipbook (from the DevForum's most-liked resources this quarter).
 
 ## Related
 - [[Community Resources]]

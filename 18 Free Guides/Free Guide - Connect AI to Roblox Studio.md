@@ -122,6 +122,11 @@ If a TestPart shows up in Studio, you're connected. Now go grab [[Free Guide - A
 - Start and stop Play to test your game and read the Output window
 - Take screenshots of the viewport and move your character
 - Search and insert assets from the Creator Store
+- Record a short video of a playtest, and save your place with a version note (added Nov 2026)
+- Create game passes and dev products, change settings and read analytics through Open Cloud, only with the permissions you give it per game (added Nov 2026)
+- Generate meshes, textures, scenes, avatars and animations (some are betas)
+
+Roblox adds tools often. The full list with dates is in the free vault: [[What's New in Roblox AI Tools]].
 
 ## Troubleshooting
 
@@ -129,6 +134,7 @@ If a TestPart shows up in Studio, you're connected. Now go grab [[Free Guide - A
 - Make sure Studio is updated and the MCP server toggle is still on.
 - If you used a JSON config, check for a missing comma or bracket. One typo breaks the whole file.
 - Close extra Studio windows if the AI is editing the wrong place.
+- Still stuck? Full checklist: [[FAQ - The Studio MCP Stopped Working]].
 
 > [!warning] Watch out
 > The AI can change anything in the place you have open. Only connect AI tools you trust, and save a copy of your game before big changes.

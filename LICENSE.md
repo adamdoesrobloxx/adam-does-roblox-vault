@@ -4,7 +4,7 @@ This vault mixes work from different creators. Each part has its own license.
 
 | Part | Made by | License |
 |---|---|---|
-| Main notes in folders 00-13 (not inside `Deep Dives`) | Adam Does Roblox | CC BY-NC 4.0 (code in the notes: free to use, see below) |
+| Main notes in folders 00-13 (not inside `Deep Dives`), plus 17 VIP Playbooks, 18 Free Guides, 19 Resources and 20 FAQ | Adam Does Roblox | CC BY-NC 4.0 (code in the notes: free to use, see below) |
 | Everything in `Deep Dives` folders, folders 14-16, Glossary, Symptom Finder, `12 Prompts/Skills`, rigs and Blender scripts | LihFolk Vault V2 | CC BY 4.0, adapted |
 | `13 Assets/Poly Haven` | Poly Haven artists | CC0 |
 | `13 Assets/Icons` (Ranks, Keyboard Keys) | RhosGFX | CC0 |

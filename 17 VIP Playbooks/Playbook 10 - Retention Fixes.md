@@ -16,6 +16,7 @@ tags: [roblox, vip-locked]
 - Stage 2: day 1
 - Stage 3: week 1
 - Common holes and how to spot them
+- Personalise by player segment
 - The weekly retention review
 
 ## Related

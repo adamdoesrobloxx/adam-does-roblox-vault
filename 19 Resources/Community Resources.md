@@ -8,7 +8,7 @@ Every useful free resource shared in the Roblox dev Discord servers Adam is in, 
 > [!info] How to read this
 > - **Open license** (MIT, Apache, Unlicense, CC0) = free to use in your games. Still read the license in the repo.
 > - **No license stated** = the creator shared it for free in their server, but didn't say you can re-share it. Get it from them, don't re-upload it.
-> - Last checked: 2026-11-18.
+> - Last checked: 2026-12-03.
 
 ## By topic
 - [[Community GitHub Skills and Repos]]: open-source Claude skills, MCP servers and starter projects.
@@ -19,14 +19,20 @@ Every useful free resource shared in the Roblox dev Discord servers Adam is in, 
 - [[Open Source Modules and Libraries]]: free Luau modules for data, networking, combat, zones, UI and effects.
 - [[Learn from Open Source Games]]: real games made public on purpose, to study with Claude.
 - [[Best DevForum Tutorials]]: the most useful community tutorials on the Roblox Developer Forum.
+- [[What's New in Roblox AI Tools]]: every official Roblox AI and Studio MCP update in 2026, with links.
+- [[Free UI Icon Sound and 3D Packs]]: hand-picked free packs (icons, UI kits, sounds, low-poly models) with licenses.
+- [[YouTube Tutorials for Roblox and AI]]: videos and channels worth watching.
+- [[FAQ Start Here]]: answers to the questions asked most in the Adam Does Roblox Discord.
+- [[Community Tips for Building with AI]]: the best tips other devs shared (research-to-vault, the kid test, player segments, faster playtests).
 
 ## By server
 
 ### Adam Does Roblox (this vault's home)
 | What | Where | License |
 |---|---|---|
-| The 5 free guides (AI prompts, monetization, connect AI to Studio, thumbnail prompts, trending ideas) | #resources, also in [[Vault Map]] under 18 Free Guides | Adam's |
-| Free templates: Codes System, Spin Wheel | https://bloxbase.net | free on Whop |
+| The 6 free guides (AI prompts, monetization, connect AI to Studio, thumbnail prompts, trending ideas, free tools starter pack) | #resources, also in [[Vault Map]] under 18 Free Guides | Adam's |
+| Free templates: Codes System, Spin Wheel, Gamepass Pads | https://bloxbase.net | free |
+| Help and feedback threads | help-your-peers and get-feedback forums, the common questions are answered in [[FAQ Start Here]] | Adam's answers |
 | Tips #1 to #7 | #tips-n-tricks, collected in [[Tips from the Discord]] | Adam's |
 
 ### millionaires club (LihFolk's server)

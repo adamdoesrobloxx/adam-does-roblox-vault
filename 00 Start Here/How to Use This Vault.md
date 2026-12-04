@@ -37,6 +37,8 @@ Only read the notes you need for the current task.
 
 **Claude in the browser or desktop app:** attach the notes you need to the chat (drag the `.md` files in). Two or three notes is enough. Don't attach the whole vault.
 
+Stuck? The step-by-step for beginners (and the mistakes people make, like uploading the zip into a chat) is in [[FAQ - How Do I Set Up the Vault with Claude]].
+
 ## 4. Don't burn your usage
 - Point Claude at **one or two notes**, not whole folders. The main notes are short on purpose.
 - Many deep dives start with a **TL;DR** box. Tell Claude "read the TL;DR first, only read more if you need it."

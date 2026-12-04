@@ -1,8 +1,8 @@
-# Adam Does Roblox Vault (free)
+# Adam Does Roblox Vault: free AI Roblox game dev vault for Claude Code
 
-**A free Obsidian vault that teaches Claude (and other AI coding tools) how to make Roblox games.** Point Claude Code at it and it already knows Luau, Roblox Studio, the engine services and how real game systems are built, before you even ask.
+**A free Obsidian vault that teaches Claude Code (and other AI coding tools like Codex and Cursor) how to make Roblox games.** Point your AI at it and it already knows Luau, Roblox Studio, the engine services, the Studio MCP and how real game systems are built, before you even ask.
 
-Made by [Adam Does Roblox](https://adamroblox.com). 1,466 Markdown notes, free CC0 game assets, rigs and Blender scripts, plus a checked list of free tools, skills and Studio plugins. Free to download on Whop.
+Made by [Adam Does Roblox](https://adamroblox.com). 1,480+ Markdown notes, a beginner FAQ for making Roblox games with AI, free CC0 game assets, rigs and Blender scripts, plus a checked list of AI skills, MCP servers, Studio plugins and open source Luau libraries (every one with its license). Free to download on Whop.
 
 ## download
 
@@ -10,12 +10,12 @@ Made by [Adam Does Roblox](https://adamroblox.com). 1,466 Markdown notes, free C
 
 This repo has the notes only, so you can read them right here on GitHub. The 3D models, textures, skies, sounds and icons (about 460 MB) are only in the full download on Whop.
 
-## quick start with claude code
+## quick start: make Roblox games with Claude Code
 
 1. Download the vault free from [Whop](https://whop.com/adam-does-roblox-llc/adam-does-roblox-vault/) and unzip it.
 2. Open the folder in Obsidian (free) to browse it.
-3. Open Claude Code in the vault folder, or add the folder to your Roblox project, and tell Claude to read `00 Start Here/How to Use This Vault.md` first.
-4. Connect Claude to Roblox Studio with the official Studio MCP so it can build in your place: [Connect AI to Roblox Studio](18%20Free%20Guides/Free%20Guide%20-%20Connect%20AI%20to%20Roblox%20Studio.md).
+3. Open Claude Code in your game's folder, add the vault path to your `CLAUDE.md`, and tell Claude to read `00 Start Here/How to Use This Vault.md` first. Step by step: [How Do I Set Up the Vault with Claude](20%20FAQ/FAQ%20-%20How%20Do%20I%20Set%20Up%20the%20Vault%20with%20Claude.md).
+4. Connect Claude to Roblox Studio with Roblox's official plugin / built-in Studio MCP so it can build, test and screenshot inside your place: [Connect AI to Roblox Studio](18%20Free%20Guides/Free%20Guide%20-%20Connect%20AI%20to%20Roblox%20Studio.md).
 
 The vault is built so Claude doesn't burn your usage: short main notes up top, deep dives only when it needs them.
 
@@ -26,7 +26,7 @@ The vault is built so Claude doesn't burn your usage: short main notes up top, d
 | [00 Start Here](00%20Start%20Here/) | 5 | readme, how to use the vault, vault map, glossary, credits |
 | [01 AI Workflow](01%20AI%20Workflow/) | 89 | building a Roblox game with Claude phase by phase, testing and fixing |
 | [02 Luau Basics](02%20Luau%20Basics/) | 88 | client vs server, where scripts go, ModuleScripts, tables, types, events |
-| [03 Engine Reference](03%20Engine%20Reference/) | 409 | the Roblox services and APIs you actually use, explained short |
+| [03 Engine Reference](03%20Engine%20Reference/) | 410 | the Roblox services and APIs you actually use, explained short, including player segments from AnalyticsService |
 | [04 Systems](04%20Systems/) | 145 | codes, shop, daily rewards, spin wheel, eggs, leaderboards, saving data, rounds |
 | [05 Security](05%20Security/) | 17 | never trust the client, validating remotes, rate limiting, safe purchases, common exploits |
 | [06 UI](06%20UI/) | 50 | phone and console UI, layouts, menus |
@@ -40,13 +40,29 @@ The vault is built so Claude doesn't burn your usage: short main notes up top, d
 | [14 Debugging and Performance](14%20Debugging%20and%20Performance/) | 40 | reading errors, DataStore and desync bugs, live servers, automated tests, performance |
 | [15 Business and Community](15%20Business%20and%20Community/) | 22 | portfolio, commissions and contracts, DevEx, hiring, licenses, moderation, Discord |
 | [16 Library](16%20Library/) | 40 | field notes: specific bugs and fixes from real projects |
-| [17 VIP Playbooks](17%20VIP%20Playbooks/) | 15 | previews of the VIP playbooks |
+| [17 VIP Playbooks](17%20VIP%20Playbooks/) | 16 | previews of the VIP playbooks |
 | [18 Free Guides](18%20Free%20Guides/) | 6 | the 6 free guides (prompts, connect AI to Studio, monetize, thumbnails, trending ideas, free tools) |
-| [19 Resources](19%20Resources/) | 11 | free tools, Studio plugins, open source modules, asset sites, community skills and repos |
+| [19 Resources](19%20Resources/) | 15 | whats new in Roblox AI tools, AI skills and MCP servers, Studio plugins, Luau libraries, free asset packs, YouTube tutorials, community tips |
+| [20 FAQ](20%20FAQ/) | 13 | straight answers to the questions people ask most about making Roblox games with AI |
 
-About 1,330 of the notes are deep dives from LihFolk Vault V2, included with permission. 90 notes are short previews of VIP notes (marked VIP).
+About 1,330 of the notes are deep dives from LihFolk Vault V2, included with permission. 91 notes are short previews of VIP notes (marked VIP).
 
 **Free assets in the full download (all CC0, use them in anything, even paid games):** 7 low-poly Kenney kits, 80 textures, 30 skies and 32 models from Poly Haven, UI packs, 400+ game icons, 230 sound effects, rank and keyboard key icons, R6/R15/animal/weapon rigs and Blender scripts that build models.
+
+## faq: making Roblox games with AI
+
+- [How do I set up the vault with Claude?](20%20FAQ/FAQ%20-%20How%20Do%20I%20Set%20Up%20the%20Vault%20with%20Claude.md)
+- [Why do my AI-made Roblox maps look bad?](20%20FAQ/FAQ%20-%20Why%20Do%20My%20AI%20Maps%20Look%20Bad.md)
+- [How do I make Roblox UI that doesn't look AI-made?](20%20FAQ/FAQ%20-%20How%20Do%20I%20Make%20UI%20That%20Does%20Not%20Look%20AI-Made.md)
+- [How do I let Claude see what it built in Roblox Studio?](20%20FAQ/FAQ%20-%20How%20Do%20I%20Let%20Claude%20See%20What%20It%20Built.md)
+- [The Studio MCP stopped working. What now?](20%20FAQ/FAQ%20-%20The%20Studio%20MCP%20Stopped%20Working.md)
+- [Can Claude make 3D models for Roblox?](20%20FAQ/FAQ%20-%20Can%20Claude%20Make%203D%20Models%20for%20Roblox.md)
+- [Do I need Rojo or Script Sync?](20%20FAQ/FAQ%20-%20Do%20I%20Need%20Rojo.md)
+- [Which AI plan should I use for Roblox?](20%20FAQ/FAQ%20-%20Which%20AI%20Plan%20Should%20I%20Use.md)
+- [Should I still learn Luau?](20%20FAQ/FAQ%20-%20Should%20I%20Still%20Learn%20Luau.md)
+- [I ran ads but nobody plays my game](20%20FAQ/FAQ%20-%20I%20Ran%20Ads%20but%20Nobody%20Plays.md)
+- [Can using AI get my Roblox game banned?](20%20FAQ/FAQ%20-%20Can%20Using%20AI%20Get%20My%20Game%20Banned.md)
+- [All questions](20%20FAQ/FAQ%20Start%20Here.md)
 
 ## start here
 
@@ -54,6 +70,8 @@ About 1,330 of the notes are deep dives from LihFolk Vault V2, included with per
 - [How to Use This Vault](00%20Start%20Here/How%20to%20Use%20This%20Vault.md): set it up and point Claude at it
 - [Vault Map](00%20Start%20Here/Vault%20Map.md): every folder and where to start
 - [Connect AI to Roblox Studio](18%20Free%20Guides/Free%20Guide%20-%20Connect%20AI%20to%20Roblox%20Studio.md): hook Claude Code into Studio
+- [What's New in Roblox AI Tools](19%20Resources/What's%20New%20in%20Roblox%20AI%20Tools.md): every Studio MCP and Roblox AI update in 2026, with links
+- [Community GitHub Skills and Repos](19%20Resources/Community%20GitHub%20Skills%20and%20Repos.md): Claude skills, MCP servers, Blender and Blockbench pipelines for Roblox, with licenses
 - [Free Tools and Resources Starter Pack](18%20Free%20Guides/Free%20Guide%20-%20Free%20Tools%20and%20Resources%20Starter%20Pack.md)
 - [Community Resources](19%20Resources/Community%20Resources.md): free skills, plugins, modules and asset sites, with licenses
 
@@ -65,7 +83,7 @@ Its only notes (`.md`), images, 3D files, sounds and a few Blender Python script
 
 ## free vs vip
 
-This is the free version. VIP ($10/month on Whop) has the full versions of the 90 preview notes: my AI workflow, every system with full code, all the prompts, 13 playbooks (monetization, AI build system, thumbnails, game ideas, launch and ads, porting games to Roblox, AI playtesting, my AI setup, retention fixes, updates and events, TikTok and Shorts, simulator and tycoon blueprint), a new trends drop every month, private Discord channels and personal feedback on your game: https://whop.com/adam-does-roblox-llc/adam-does-roblox-vip/
+This is the free version. VIP ($10/month on Whop) has the full versions of the 91 preview notes: my AI workflow, every system with full code, all the prompts, 14 playbooks (monetization, AI build system, thumbnails, game ideas, launch and ads, porting games to Roblox, AI playtesting, my AI setup, retention fixes, updates and events, TikTok and Shorts, simulator and tycoon blueprint, AI art pipeline for maps, UI and models), a new trends drop every month, private Discord channels and personal feedback on your game: https://whop.com/adam-does-roblox-llc/adam-does-roblox-vip/
 
 ## updates
 
@@ -78,6 +96,7 @@ This vault mixes work from different creators, each with its own license. Short 
 - my notes: CC BY-NC 4.0. Share and remix with credit, don't sell them. Any code in them is free to use in any game, even paid ones
 - deep dives, rigs and Blender scripts: LihFolk Vault V2, CC BY 4.0, included with permission
 - Kenney, Poly Haven and rhosgfx assets: CC0, free for anything
+- everything in 19 Resources is linked, not copied, with each creator and license listed
 
 Full details in [LICENSE.md](LICENSE.md) and [Credits and Licenses](00%20Start%20Here/Credits%20and%20Licenses.md).
 
